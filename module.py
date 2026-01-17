@@ -5,9 +5,6 @@ class student_entry:
         self.name = name
         self.rollno = random.randint(1,22)
         filename = "students_data.txt"
-        # time.sleep(0.5)
-        # print(".",end="",flush=True)
-        # print()
         time.sleep(2)
         print("Initializing the class value for student",end="")
         with open(filename,"a") as file:
