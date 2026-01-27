@@ -1,4 +1,3 @@
-import time
 import random
 class student_entry:
     def __init__(self, name):
